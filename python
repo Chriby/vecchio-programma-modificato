@@ -1,0 +1,22 @@
+# Tuple Assignment
+tup1 = (8, 99, 90, 6.7)
+rollno, english, maths, GPA = tup1
+
+print(english)
+print(rollno)
+print(GPA)
+print(maths)
+
+# Riepilogo con f-string
+print(f"\nStudente {rollno}: Ing={english}, Mat={maths}, GPA={GPA}")
+
+# Scambio di due valori senza variabile temporanea (usa una tuple)
+a, b = 10, 20
+a, b = b, a
+print(f"Dopo lo scambio: a={a}, b={b}")
+
+# Unpacking con * : il primo in first, il resto in others
+scores = (english, maths, 85, 72)
+first, *others = scores
+print(f"Primo voto: {first}, altri: {others}")
+
